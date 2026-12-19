@@ -11,4 +11,4 @@ linkColor = "#75AEE7"
 font = "sans serif"
 
 [server]
-maxUploadSize = 20
+maxUploadSize = 200
