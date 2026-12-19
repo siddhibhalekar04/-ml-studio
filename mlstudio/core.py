@@ -21,7 +21,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.ensemble import (RandomForestClassifier, RandomForestRegressor, ExtraTreesClassifier, ExtraTreesRegressor, GradientBoostingClassifier, GradientBoostingRegressor)
 from sklearn.tree import DecisionTreeClassifier, DecisionTreeRegressor
 
-MAX_UPLOAD_BYTES = 20 * 1024 * 1024
+MAX_UPLOAD_BYTES = 200 * 1024 * 1024
 MAX_ROWS = 100_000
 MAX_CATEGORIES = 100
 CLASSIFICATION_MODELS = ("Logistic Regression", "Decision Tree", "Random Forest", "Extra Trees", "Gradient Boosting", "KNN")
